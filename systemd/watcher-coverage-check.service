@@ -1,0 +1,7 @@
+[Unit]
+Description=Watcher coverage check + self-heal
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/watcher-coverage/watcher_coverage.py --config %h/watcher-coverage/watcher-coverage.json
